@@ -213,3 +213,9 @@ Bilello Blog = https://bilello.blog/2024/the-week-in-charts-11-13-24
 
 [Watch List]
 USDILS = https://www.tradingview.com/chart/XdOqyk50/?symbol=FOREXCOM%3AUSDILS
+
+[Claude]
+Claude AI = https://claude.ai
+Anthropics Github = https://github.com/anthropics
+Claude Skills Github = https://github.com/abubakarsiddik31/claude-skills-collection
+MPC Market = https://mcpmarket.com/
