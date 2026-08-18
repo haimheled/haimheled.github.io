@@ -218,4 +218,4 @@ USDILS = https://www.tradingview.com/chart/XdOqyk50/?symbol=FOREXCOM%3AUSDILS
 Claude AI = https://claude.ai
 Anthropics Github = https://github.com/anthropics
 Claude Skills Github = https://github.com/abubakarsiddik31/claude-skills-collection
-MPC Market = https://mcpmarket.com/
+MCP Market = https://mcpmarket.com/
