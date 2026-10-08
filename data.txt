@@ -57,6 +57,8 @@ Basketball Replay = https://basketball-video.com/
 Free Media = https://fmhy.net/
 StreamX TV = https://www.streamxtv.tech/
 MovieZ = https://1moviesz.to/home
+mutstreams = https://mutstreams.top/basketball/
+strmfree = https://strmfree.st/
 
 [AI]
 ChatGPT = https://chat.openai.com/auth/login
