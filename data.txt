@@ -169,6 +169,7 @@ Super Gas = http://sgas.co.il
 [Utilities]
 # Babylon = http://online.babylon.com/trans_box/myindex.php?lang=EN&affiliate=CD1
 Quick Email = https://nospam.today
+Storage.to = https://storage.to
 Links Archive = https://archive.md/
 Wikipedia = https://he.wikipedia.org
 IP Address = https://ipecho.net/plain
