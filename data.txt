@@ -165,6 +165,7 @@ ISP & Landline = https://bmy.bezeq.co.il/
 # ISP content = https://www.hotnet.net.il
 Credit Card = https://www.cal-online.co.il
 Super Gas = http://sgas.co.il
+Yearly Report = https://docs.google.com/spreadsheets/d/13VhXn0x_HKyPzKygtt6M6ptxkdBZSqIO5TdE3QoNZ3Y/edit?gid=1889495753#gid=1889495753
 
 [Utilities]
 # Babylon = http://online.babylon.com/trans_box/myindex.php?lang=EN&affiliate=CD1
